@@ -4,7 +4,7 @@
 
 ---
 
-I lead **automation and digital delivery** on capital projects in regulated industry, build **AI workflow tools** on the side, and after hours design sounds and compose soundscapes. I'm based in Ireland.
+I lead **automation and digital delivery** on capital projects in regulated industry, build **AI workflow tools** on the side, and after hours work as an environmental, film and ambient composer. I'm based in Ireland.
 
 ### 🎛️ Projects
 | | |
@@ -14,8 +14,15 @@ I lead **automation and digital delivery** on capital projects in regulated indu
 | [**LangChain Labs**](https://github.com/yotta-prime/langchain-labs) | Runnable edition of *Learning LangChain* for the team class I run: book text and examples ported to LangChain / LangGraph 1.x, revisions noted in place (private, class members) |
 | **Black Cuillin** | Main workshop repo, including the Ableton Extensions work (local, not published yet) |
 
+### 🔒 Private repos (by invitation)
+| | |
+|---|---|
+| **ai-workflow-manager** | The Project Chronicle application: AI workflow manager for regulated environments, LangGraph orchestration and Part 11 audit trails (under independent audit) |
+| **ypq_stron** | Personal quant research lab: backtests on daily prices, then forward runs on simulated money; self-hosted on a Synology NAS |
+| **langchain-labs** | The runnable *Learning LangChain* edition above |
+
 ### 🔊 Now building
-**Grid Theory** (techno rhythm algorithms with MIDI export) · **Wavetable Builder** · **Cyberdeck**
+**Grid Theory** (rhythm, pulse and texture algorithms for ambient and film scoring, with MIDI export) · **Wavetable Builder** · **Cyberdeck**
 
 ### 📡 Patch in
 [LinkedIn](https://www.linkedin.com/in/dbarbour/) · [Email](mailto:db.pwn.list@gmail.com) · [SoundCloud](https://soundcloud.com/david-barbour-3)
