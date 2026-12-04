@@ -1,5 +1,5 @@
 <h1 align="center">Dave B</h1>
-<p align="center"><b>Signal, pattern, process</b> — from plant floors to dancefloors.</p>
+<p align="center"><b>Signal, Pattern, Process</b></p>
 <p align="center"><a href="https://yotta-prime.github.io">yotta-prime.github.io</a></p>
 
 ---
