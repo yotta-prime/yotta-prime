@@ -4,7 +4,7 @@
 
 ---
 
-I lead **automation and digital delivery** on capital projects in regulated industry, build **AI workflow tools** on the side, and after hours write **techno**: rhythm theory, generative MIDI, Ableton extensions and synth wavetables. I'm based in Ireland.
+I lead **automation and digital delivery** on capital projects in regulated industry, build **AI workflow tools** on the side, and after hours design sounds and compose soundscapes . I'm based in Ireland.
 
 ### 🎛️ Projects
 | | |
